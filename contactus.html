@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="assstylesheet.css" type="text/css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    .contact
+    {
+        display:grid;
+        grid-template-columns:25% 70%;
+        grid-template-rows: 70vh;
+        grid-template-areas:"con conf";
+        gap:40px;
+        background-color:transparent;
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+        margin-left:20px;
+    
+        padding-left:40px;
+        
+        padding-right:40px;
+    }
+    .detail{
+        grid-area:con;
+        border-top:0px;
+        border-left: 0px;
+        border-right: 10px;
+        border-left:0px;
+        border-bottom:0px;
+        border-color: white;
+        border-style: double;
+    }
+    .detail:hover{
+        font-weight: bold;
+    }
+    .contactform{
+        grid-area: conf;
+        background-color: transparent;
+    }
+    .tableform td{
+        padding:5px;
+    }
+  #submit{
+    background-color:black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    height: 50px;
+    width: 100px;
+    padding: 8px;
+    border-radius: 5px;
+   
+  }
+  
+  .submit{
+     position:absolute;
+    bottom: 100px;
+    right:200px;
+  }
+  .submit:hover{
+    box-shadow: 5px 5px 10px whitesmoke;
+  }
+  .reset{
+   position:absolute;
+    bottom: 100px;
+    right:70px;
+  }
+   .reset:hover{
+    box-shadow: 5px 5px 10px whitesmoke;
+  }
+  .eform{
+     background-color:white;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    padding: 5px;
+    width: 250px;
+   
+    border-radius: 5px;
+
+  }
+  .formlabel{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+
+  }
+    
+</style>
+    
+</head> 
+<body>
+    <div class="sitecontainer">
+    <header><h1>Contact Us</h1>
+        <nav>
+             <a href="index.html">Home</a>
+             <a href="AboutMe.html">About Me</a>
+       
+             <a href="portfolio.html">Portfolio</a>
+             <a href="contactus.html">Contact Us</a>
+        </nav>
+        </header>
+        <section class="contact">
+            <div class="detail"> 
+                <h3>Contact Info: </h3>
+                 
+                 <p><i class="fa-solid fa-phone"></i>&nbsp;&nbsp;&nbsp;+91 8012333340</pre></p>
+                  <p><i class="fa-solid fa-envelope"></i>&nbsp;&nbsp;&nbsp;  coolnaandhi@gmail.com</pre> </p>
+                   <p><i class="fa-brands fa-linkedin"></i>&nbsp;&nbsp;&nbsp;  Nandhini Sivakumar</pre></p>
+                    <p><i class="fa-brands fa-github"></i>&nbsp;&nbsp;&nbsp; nandhinis_diary</pre></p>
+                   </div>
+                   <div class="contactform">
+                    <h3>Enquiry Form</h3>
+                    <form action="success.html" method="post">
+                    <table class="tableform"style height:800px;text-align: center;>
+                        <tr>
+                            <td><label id="formlabel">Name</label></td>
+                            <td><input class="eform" type="txt",name="name",value="" required></td>
+                        </tr>
+                         <tr>
+                            <td><label id="formlabel">Phone</label></td>
+                            <td><input class="eform" type="tel",name="phone",value="", min="0",max="0"pattern[0-9]{10},required></td>
+                        </tr>
+                         <tr>
+                            <td><label id="formlabel">Email</label></td>
+                            <td><input  class="eform" type="email" name="Email",value="" required></td>
+                    
+                        </tr>
+                         
+                         <tr>
+                            <td><label id="formlabel">Organisation Name</label></td>
+                            <td><input  class="eform" type="txt" name="companyname" value=""></td>
+    
+                        </tr>
+                        <tr>
+                            <td><label id="formlabel">Client Type</label></td>
+                            <td><input type="radio" name="client" value="">Individual
+                             <input type="radio" name="client" value="">Organisation</td>
+                        </tr>
+                        <tr>
+                            <td><label id="formlabel">Services needed</label></td>
+                            <td><input type="checkbox" name="tools" value="Front End">Front End
+                             <input type="checkbox" name="tools" value="Back End">Back End<br>
+                             
+                             <input   type="checkbox" name="tools" value="UX design">UX Design
+                             <input   type="checkbox" name="tools" value="Graphic Design">Graphic Design<br>
+                             <input   type="checkbox" name="tools" value="Fullstack">Full Stack Development<br>
+                             <input   type="checkbox" name="tools" value="Database Management">Database Management</td>
+                            </td>
+                        </tr>
+                        <tr>
+
+                            <td><label id="formlabel">Budget</label></td>
+                            <td><select  class="eform">
+                                <option>5k-20k</option>
+                                <option>20-50k</option>
+                                <option>50-100k</option>
+                                <option>Hourly Basis</option>
+                
+                            </select></td>
+
+                            
+                        </tr>
+                        <tr>
+                            <td><label id="formlabel">Description</label>
+                            <td><textarea  class="eform" required cols="60",rows="350" value="description"> </textarea></td>
+                        </tr>
+                         <tr>
+                           <td><label id="formlabel">Deadline Date</label></td>
+                            <td><input  class="eform" type="date" name="deadline" value=""></td>
+                            
+                         </tr>
+                    </table>
+                          <input id="submit" class="submit" type="submit" value="SUBMIT">
+                            <input id="submit" class="reset" type="reset" value="RESET">
+                    </form>
+                   </div>
+                  
+        </section>
+         <footer>
+        <p align="right"><b>www.nandhini.com</b></p>
+    </footer>
+     </div>   
+</body>
+</html>
